@@ -16,6 +16,18 @@ Putting buttons next to eachother:
     `<div class="col-xs-4"><button class="btn btn-block btn-danger">Delete</button></div>`
   `</div>`
 
+## Use Spans for Inline Elements
+
+![](https://i.imgur.com/O32cDWE.png)
+
+Spans are another way to change formatting.
+
+`<p>Top 3 things cats <span class = "text-danger">hate:</span></p>`
+
+## Create a Custom Heading
+
+
+
 
 
 
