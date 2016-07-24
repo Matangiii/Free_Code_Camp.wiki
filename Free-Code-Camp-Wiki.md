@@ -26,9 +26,35 @@ Spans are another way to change formatting.
 
 ## Create a Custom Heading
 
+Use different sized columns to put two elements next to each other in a small screen.
 
+`<div class="container-fluid">`
+  `<div class="row"> <div class="col-xs-8"> `
+      `<h2 class="text-primary text-center">CatPhotoApp</h2></div> `
 
+  `<div class="col-xs-4">`
+    `<a href="#"><img class="img-responsive thick-green-border" src="https://bit.ly/fcc-relaxing-cat"></a></div> `
+  `</div>`
 
+## Add Font Awesome Icons to Our Buttons
+
+Font Awesome is a convenient library of vector icons (*.svg).
+
+Go here for the library: [http://fontawesome.io/cheatsheet/](http://fontawesome.io/cheatsheet/)
+
+To add FA to any app, include this code at the top:
+
+`<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css"/>`
+
+Add FA to the i element in order to indicate FA: 
+
+`<i class="fa fa-info-circle"></i>`
+
+## Responsively Style Radio Buttons
+
+You can use the Bootstrap col-xs-* classes to style form elements. Here we used them to evenly spread out radio buttons.
+
+## 
 
 
 
