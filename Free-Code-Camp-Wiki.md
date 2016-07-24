@@ -2,6 +2,11 @@
 
 # Responsive Design with Bootstrap 
 
+## Create a Bootstrap Headline
+
+Code for the top: <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css"/>
+
+
 ## Use the Bootstrap Grid to Put Elements Side By Side
 ![](https://i.imgur.com/FaYuui8.png)
 
@@ -54,7 +59,12 @@ Add FA to the i element in order to indicate FA:
 
 You can use the Bootstrap col-xs-* classes to style form elements. Here we used them to evenly spread out radio buttons.
 
-## 
+## Create a Bootstrap Headline
+
+We created a jQuery playground and set the h3 class to text-primary and text-center. Quotations go around the two classes not between.
+
+`<h3 class="text-center text-primary">jQuery Playground</h3>`
+
 
 
 
