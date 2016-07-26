@@ -110,10 +110,88 @@ Include the hash tag `$("#well")` if the element you are referring to is an ID.
 
 ## Remove Classes from an element with jQuery
 
+Just use `.removeClass`
 
+## Change the CSS of an Element Using jQuery
 
+Change the CSS of an HTML element using jQuery: `$("#target1").css("color", "blue");`
 
+_(Under what circumstances would I want to use this method rather than others to make changes?)_
 
+## Disable an Element Using jQuery
 
+.prop function allows you to adjust the properties of an element--including to disable it.
 
+`$("#target1").prop("disabled", true);`
+
+## Change Text Inside an Element Using jQuery
+
+jQuery has a function called `.html()` that lets you add HTML tags and text within an element. Any content previously within the element will be completely replaced with the content you provide using this function. You can change the text or the HTML properties already assigned.
+
+jQuery also has a similar function called `.text()` that only alters text without adding tags
+
+` $("#target4").html("<em>#target4</em>")`
+
+## Remove an Element Using jQuery
+
+jQuery has a function called .remove() that will remove an HTML element entirely.
+
+`$("#target4").remove();`
+
+## Use appendTo to Move Elements with jQuery
+
+if we wanted to move target4 from our right well to our left well, we would use:
+
+`$("#target4").appendTo("#left-well");`
+
+## Clone an Element Using jQuery (& Function Chaining)
+
+If we wanted to copy target2 from our left-well to our right-well, we would use:
+
+`$("#target2").clone().appendTo("#right-well");`
+
+## Target the Parent of an Element Using jQuery
+
+Parent Element: The element above the given element from which the given element inherits properties.
+
+Use the `parent()` function to address the parent of any given element then chain together with additional functions.
+
+`$("#left-well").parent().css("background-color", "blue")`
+
+## Target the Children of an Element Using jQuery
+
+Same thing as above, but use children and go in the opposite direction.
+
+(Here, the children of my #right-well were the buttons and the parent of my #right-well was the background.)
+
+## Target a Specific Child of an Element Using jQuery
+
+jQuery uses CSS Selectors to target elements. target:nth-child(n) css selector allows you to select all the nth elements with the target class or element type.
+
+Here's how you would give the third element in each well the bounce class:
+
+`$(".target:nth-child(3)").addClass("animated bounce");` 
+
+## Target Even Numbered Elements Using jQuery
+
+Here's how you would target all the odd-numbered elements with class target and give them classes:
+
+`$(".target:odd").addClass("animated shake");`
+
+**Note that jQuery is zero-indexed, meaning that, counter-intuitively, :odd selects the second element, fourth element, and so on.**
+
+## Use jQuery to Modify the Entire Page
+
+Make the entire body fade out:  `$("body").addClass("animated fadeOut");`
+
+# Projects
+
+Use the read-search-ask methodology if you get stuck! Each project typically takes most campers a few days to do.
+
+## Build a Tribute Page
+
+* Build a tribute page that is functionally similar to this: https://codepen.io/FreeCodeCamp/full/NNvBQW/
+* For anchor tags use `target="blank"` in order to force the browser to open the link in a new tab
+* Completely use HTML and Bootstrap
+* Only CSS should be setting the top margin to 60 px
 
