@@ -195,3 +195,12 @@ Use the read-search-ask methodology if you get stuck! Each project typically tak
 * Completely use HTML and Bootstrap
 * Only CSS should be setting the top margin to 60 px
 * A User Story is a description of functionality from an end-user perspective. (i.e. "I can view a tribute story with a picture and text," means that the page should have both text and images.)
+
+My notes:
+* `<img>` is an in-line element, this means that it behaves differently than block elements. To center an image, nest the image between `<center> </center>` tags.
+* Link to Tribute Page: https://codepen.io/Matangiii/pen/oLdRWQ
+
+## Build a Portfolio
+
+*
+
