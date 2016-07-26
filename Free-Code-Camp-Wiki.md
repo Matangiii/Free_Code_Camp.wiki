@@ -194,4 +194,4 @@ Use the read-search-ask methodology if you get stuck! Each project typically tak
 * For anchor tags use `target="blank"` in order to force the browser to open the link in a new tab
 * Completely use HTML and Bootstrap
 * Only CSS should be setting the top margin to 60 px
-
+* A User Story is a description of functionality from an end-user perspective. (i.e. "I can view a tribute story with a picture and text," means that the page should have both text and images.)
